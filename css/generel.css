@@ -1,0 +1,899 @@
+header {
+  position: relative;
+  height: 65px;
+}
+
+.forsideheader {
+  height: 100vh;
+}
+
+.logo-header {
+  position: absolute;
+  top: 20px; /* Adjust as needed */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2; /* Makes sure it's above the image */
+  width: 125px; /* Adjust size as needed */
+}
+
+.white-line {
+  position: absolute;
+  top: 60px; /* Adjust to be just below the logo */
+  left: 0;
+  width: 100vw;
+  height: 2px;
+  background: white;
+  z-index: 2;
+}
+
+.sortlogo-header {
+  position: absolute;
+  margin-top: -40px;
+  place-content: center;
+  z-index: 3;
+}
+.sortlogo-header img {
+  width: 170px;
+  padding-left: 250px;
+}
+
+.black-line {
+  position: absolute;
+  top: 62px;
+  width: 100vw;
+  height: 3px;
+  background: black;
+  z-index: 2;
+}
+
+.forsidebillede {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  filter: blur(3px);
+}
+
+.forsideskrift {
+  width: 100vw;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(227, 21, 21, 0.879);
+  z-index: 3;
+}
+
+.forsideh1 {
+  font-size: 38px;
+  text-align: center;
+  margin-bottom: -5px;
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.forsideh2 {
+  font-size: 25px;
+  margin-top: -20px;
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-weight: 100;
+  color: white;
+  -webkit-text-stroke: 0.3px black;
+}
+
+.forsideh1 h1,
+.forsideh2 h2 {
+  margin: 0;
+}
+
+.vælgdinby {
+  margin-top: 120px;
+  margin-bottom: -5px;
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+}
+
+.berlinknap .bycaption {
+  text-align: center;
+  font-size: 30px;
+  color: #ff000024;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+  -webkit-text-stroke: 1px red;
+}
+
+.pakkeguideknap .bycaption {
+  text-align: center;
+  font-size: 30px;
+  color: #ff000024;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+  -webkit-text-stroke: 1px red;
+}
+
+.bookingknap .bycaption {
+  text-align: center;
+  font-size: 30px;
+  color: #ff000024;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+  -webkit-text-stroke: 1px red;
+}
+
+.læsogsåom {
+  margin-top: 50px;
+  margin-bottom: -5px;
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+}
+
+.undersidebillede {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  object-fit: cover;
+  display: block;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  filter: grayscale(1);
+}
+
+.h1berlin {
+  font-size: 40px;
+  position: absolute;
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  top: 480px;
+  left: 35px;
+  z-index: 1;
+  -webkit-text-stroke: 2.5px rgb(227, 21, 21);
+}
+
+.bysiteh2er {
+  margin-top: 50px;
+  margin-bottom: -5px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 30px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: black;
+}
+
+h3 {
+  font-size: 20px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+}
+
+p,
+ul,
+li {
+  font-size: 15px;
+  font-family: "Arial", sans-serif;
+  font-weight: 200; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+  color: black;
+  line-height: 2;
+  padding: 20px;
+  text-align: center;
+}
+
+p {
+  padding-left: 20px;
+  padding-right: 50px;
+}
+
+.bybilleder-berlin {
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+.bybilleder-berlin img {
+  max-width: 100%;
+}
+
+.grid1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 30px;
+  gap: 10px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.oplevelsergrid1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 30px;
+  gap: 10px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.stederatbogrid1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 30px;
+  gap: 10px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.grid1 {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 100px;
+}
+
+.højresidet {
+  text-align: right;
+  margin-bottom: -80px;
+  margin-top: 30px;
+  padding: 30px;
+}
+
+.venstresidet {
+  text-align: left;
+  padding: 30px;
+  margin-top: -30px;
+}
+
+/*Booking side*/
+
+.h1booking {
+  font-size: 30px;
+  position: absolute;
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  top: 500px;
+  left: 40px;
+  z-index: 1;
+  -webkit-text-stroke: 1px rgb(227, 21, 21);
+}
+
+.bookingstorp {
+  margin-top: 60px;
+  padding: 10px;
+  text-align: center;
+  line-height: 2;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.bookingstorp h2 {
+  font-size: 20px;
+}
+
+.lyspære {
+  margin-bottom: 30px;
+  padding: 20px;
+  text-align: center;
+  line-height: 2;
+  width: 95%;
+}
+
+.piggybank {
+  margin-top: 30px;
+  padding: 20px;
+  margin-bottom: -50px;
+  text-align: center;
+  size: 50px;
+}
+
+.lostbird {
+  margin-top: 30px;
+  padding: 20px;
+  margin-bottom: -50px;
+  text-align: center;
+  size: 50px;
+}
+
+.pinkbaggrund {
+  background-color: rgba(255, 0, 0, 0.184);
+  margin-top: 60px;
+  padding-bottom: 30px;
+  padding-top: 5px;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.antaldagehvertsted p {
+  padding: 70px;
+}
+
+.budget {
+  background-color: rgba(255, 0, 0, 0.184);
+  margin-top: 60px;
+  padding-bottom: 30px;
+  padding-top: 5px;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.gråbaggrund {
+  background-color: rgba(0, 0, 0, 0.044);
+  padding-top: 10px;
+  padding-bottom: 20px;
+  margin: 50px;
+}
+
+.wave {
+  margin-top: 30px;
+  padding: 20px;
+  margin-bottom: -50px;
+  text-align: center;
+  size: 5%;
+}
+
+/*Pakkeguide side*/
+
+.h1pakkeguide {
+  font-size: 30px;
+  position: absolute;
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  top: 500px;
+  left: 40px;
+  z-index: 1;
+  -webkit-text-stroke: 2px rgb(227, 21, 21);
+}
+
+.pakkeguidep {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+  padding: 40px;
+  line-height: 8;
+}
+.pakkeguidep p {
+  text-align: left;
+}
+
+.femgoderåd p {
+  text-align: left;
+}
+
+.helepakkelisten {
+  margin-top: 100px;
+}
+
+.pakkeguideintro h2 {
+  padding: -30px;
+  line-height: 50px;
+  font-size: 20px;
+  margin-top: 50px;
+}
+
+.grid1-1-pakkeguide {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+  margin-top: -50px;
+  padding-left: 50px;
+  margin-left: -10px;
+  margin: 40px;
+
+  .musthaves,
+  .nicetohave {
+    padding: 30px;
+    padding-left: 50px;
+    gap: 10px;
+    text-align: center;
+    margin-right: 20px;
+    margin-top: -50px;
+    margin-bottom: -20px;
+  }
+
+  .nicetohave h2 {
+    font-size: 20px;
+  }
+
+  .musthaves h2 {
+    font-size: 20px;
+  }
+
+  .musthaves {
+    margin-left: -50px;
+  }
+
+  .nicetohave {
+    margin-right: -50px;
+  }
+}
+
+/* Footer styles */
+footer {
+  width: 100vw;
+  border-top: 2px solid black; /* Creates the black line */
+  background: white;
+  padding: 0 0 20px 0;
+  box-sizing: border-box;
+  margin-top: 80px;
+}
+
+.logo-footer {
+  width: 150px; /* Adjust size as needed */
+  display: block;
+  z-index: 10;
+  margin-top: -25px;
+  padding: 10px;
+}
+
+.footer-text {
+  text-align: right;
+  padding: 40px;
+  font-family: "Arial", sans-serif;
+  font-weight: 200; /* Try 200, 400, 500, or 700 */
+  font-style: normal;
+  margin-top: -90px;
+  line-height: 2;
+}
+
+.mail-ikon {
+  width: 50px;
+  vertical-align: middle;
+  margin-top: 10px;
+}
+/* burgermenu */
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: left;
+}
+
+.menu a:hover {
+  color: red;
+}
+
+.burger {
+  width: 40px;
+  height: 60px;
+  width: 50px;
+  cursor: pointer;
+  padding-left: 20px;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+.menu {
+  display: none;
+}
+.burger {
+  display: block;
+  background-color: transparent;
+  border: 0;
+}
+.burger.active .line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+  transition: 0.2s linear;
+}
+
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+  transition: 0.15s linear;
+}
+
+.burger.active .line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+  transition: 0.2s linear;
+}
+
+nav.active .menu {
+  display: block;
+  background-color: #ffffff;
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: max-content;
+  padding: 20px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+nav.active .menu li {
+  margin: 0px 20px;
+}
+
+nav.active .menu a {
+  font-size: 24px;
+  line-height: 0.5;
+}
+
+@media (width >= 800px) {
+  .sortlogo-header {
+    position: absolute;
+    top: 20px; /* Adjust so it's just above the black line */
+    padding-left: 650px;
+    z-index: 3;
+  }
+
+  .bybilleder {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 80px;
+    margin: 50px;
+    gap: 50px;
+  }
+
+  .bybilleder2 {
+    padding: 80px;
+    margin: 50px;
+    gap: 5px;
+  }
+
+  .bybilleder2 img {
+    width: fit-content;
+  }
+
+  .berlinknap .bycaption {
+    text-align: center;
+    font-size: 50px;
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400; /* Try 200, 400, 500, or 700 */
+    font-style: normal;
+    -webkit-text-stroke: 2px red;
+  }
+
+  .pakkeguideknap .bycaption {
+    text-align: left;
+    font-size: 50px;
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400; /* Try 200, 400, 500, or 700 */
+    font-style: normal;
+    -webkit-text-stroke: 2px red;
+  }
+
+  .bookingknap .bycaption {
+    text-align: left;
+    font-size: 50px;
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400; /* Try 200, 400, 500, or 700 */
+    font-style: normal;
+    -webkit-text-stroke: 2px red;
+  }
+
+  .pakkeguideknap img {
+    width: 700px;
+  }
+
+  .læsogsåom,
+  .vælgdinby {
+    font-size: 35px;
+    margin-bottom: -80px;
+  }
+
+  .forsideh1 {
+    font-size: 70px;
+  }
+  .forsideh2 {
+    font-size: 30px;
+    margin-top: -50px;
+    text-align: center;
+    margin-left: -90px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 100;
+    color: white;
+    -webkit-text-stroke: 0.3px black;
+  }
+
+  .stederatbogrid1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 30px;
+    gap: 10px;
+    margin-bottom: 40px;
+    text-align: left;
+    padding-left: 200px;
+  }
+  .stederatbogrid1-1 p {
+    text-align: left;
+    padding: 0;
+  }
+
+  .oplevelsergrid1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0px;
+    gap: 10px;
+    margin-bottom: 40px;
+    text-align: left;
+    padding-left: 200px;
+  }
+  .oplevelsergrid1-1 p,
+  h3 {
+    text-align: left;
+    padding: 0;
+  }
+
+  .h1berlin {
+    font-size: 60px;
+    position: absolute;
+    margin-left: 30px;
+    font-family: "BBH Sans Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(255, 255, 255);
+    top: 480px;
+    left: 35px;
+    z-index: 1;
+    -webkit-text-stroke: 2.5px rgb(227, 21, 21);
+  }
+
+  .bysiteh2er h2 {
+    margin-top: 60px;
+    margin-bottom: px;
+    text-align: center;
+    font-size: 30px;
+  }
+
+  .wheretoeat .grid1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 30px;
+    gap: 10px;
+    margin-bottom: 40px;
+    text-align: left;
+    padding-left: 200px;
+  }
+
+  .wheretoeat .grid1 p {
+    text-align: left;
+    padding: 0;
+  }
+
+  .wheretoeat h3 {
+    font-style: italic;
+  }
+
+  .morgenmadsguidedesk h3 {
+    font-style: italic;
+    padding: -60px;
+  }
+  .morgenmadsguidedesk p {
+    padding: -40px;
+  }
+
+  .gråbaggrunddesk {
+    background-color: rgba(0, 0, 0, 0.044);
+    padding-top: 10px;
+    padding-bottom: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+  }
+
+  .morgenmadsguidedesk {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 30px;
+    margin-bottom: 40px;
+    gap: 130px;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+  .morgenmadsguidedesk p {
+    text-align: left;
+    padding: 0;
+  }
+
+  .sortlogo-header {
+    position: absolute;
+    margin-top: -6px;
+    place-content: center;
+    z-index: 3;
+  }
+  .sortlogo-header img {
+    width: 170px;
+    place-content: center;
+    padding-left: 50px;
+  }
+
+  .h1booking {
+    font-size: 45px;
+    position: absolute;
+    font-family: "BBH Sans Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgba(255, 255, 255, 0.979);
+    top: 600px;
+    left: 40px;
+    z-index: 1;
+    padding-left: 50px;
+    -webkit-text-stroke: 3px rgb(227, 21, 21);
+  }
+  .antaldageogbudget {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .antaldagehvertsted {
+    background-color: rgba(255, 0, 0, 0.184);
+    margin-top: 50px;
+    margin-bottom: 10px;
+    padding-bottom: 50px;
+    padding-top: -20px;
+    margin-left: 40px;
+  }
+
+  .budget {
+    background-color: rgba(255, 0, 0, 0.184);
+    margin-top: 50px;
+    margin-bottom: 10px;
+    margin-right: 40px;
+    padding-bottom: 50px;
+    padding-top: -20px;
+  }
+
+  .bookingstorp {
+    margin-top: 60px;
+    padding: 0px;
+    text-align: center;
+    line-height: 2;
+    width: 95%;
+  }
+  .bookingstorp h2 {
+    font-size: 30px;
+  }
+
+  .h1pakkeguide {
+    font-size: 50px;
+    position: absolute;
+    font-family: "BBH Sans Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    top: 600px;
+    left: 50px;
+    z-index: 1;
+    -webkit-text-stroke: 3px rgb(227, 21, 21);
+  }
+
+  .pakkeguidep {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    padding: 70px;
+    line-height: 8;
+  }
+
+  .pakkeguidep p {
+    padding: 100px;
+    font-size: medium;
+    text-align: left;
+    margin-bottom: -120px;
+    margin-top: -50px;
+  }
+  .helepakkelisten {
+    margin-top: 100px;
+  }
+
+  .gråbaggrund p {
+    padding: 50px;
+    text-align: left;
+  }
+
+  .pakkeguideintro h2 {
+    padding: -30px;
+    line-height: 70px;
+    font-size: 35px;
+    margin-top: 50px;
+  }
+
+  .musthaves,
+  .nicetohave {
+    background-color: rgba(255, 0, 0, 0.184);
+    padding: 30px;
+    padding-left: 50px;
+  }
+
+  .grid1-1-pakkeguide {
+    gap: 40px;
+  }
+
+  .logo-footer {
+    width: 200px; /* Adjust size as needed */
+    display: block;
+    z-index: 10;
+    margin-top: -25px;
+    padding: 10px;
+  }
+  .grid1-1-pakkeguide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+    margin-top: -50px;
+    margin: 80px;
+  }
+
+  .bookingstorp {
+    margin-top: 60px;
+    padding: 40px;
+    text-align: center;
+    line-height: 2;
+    width: 95%;
+  }
+
+  .femgoderåd h3 {
+    text-align: center;
+  }
+
+  .gråbaggrund .femgoderåd {
+    padding: 60px;
+    padding-top: 20px;
+    margin-top: -20px;
+  }
+
+  .budget h2 {
+    padding-bottom: 45px;
+  }
+  .budget {
+    padding: 20px;
+  }
+}
